@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Used-car guides rank model years by how many were sold</title>
+<meta name="description" content="84,715 NHTSA complaints across 14 popular used cars. A complaint count is not a failure rate, and every guide that ranks model years by raw count is partly ranking them by sales volume without saying so.">
+<link rel="canonical" href="https://alexenabled.github.io/what-actually-breaks/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Used-car guides rank model years by how many were sold">
+<meta property="og:description" content="84,715 complaints from NHTSA's own record, and the one measure that survives having no sales figures.">
+<meta property="og:url" content="https://alexenabled.github.io/what-actually-breaks/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"Used-car guides rank model years by how many were sold",
+"description":"84,715 NHTSA complaints across 14 popular used cars, and the measure that survives having no sales figures.",
+"author":{"@type":"Person","name":"Alex"},
+"datePublished":"2026-12-06",
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://alexenabled.github.io/what-actually-breaks/"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Used-car guides rank model years by how many were sold</h1>
+<p class="lede">They do not say so, and most of them do not know. Here is what 84,715 complaints in NHTSA&rsquo;s own record say instead, and the one measure that survives not having any sales figures.</p>
+<p class="meta">Alex &middot; 6 December 2026 &middot; 14 models, 164 model years, 729 recall campaigns</p>
+
+<h2>The problem with every &ldquo;avoid this year&rdquo; list</h2>
+
+<p>The US National Highway Traffic Safety Administration publishes every complaint an owner files, free, with no key. It is the obvious source for a used-car buying guide, and it is where most of them get their numbers.</p>
+
+<p>It has no denominator.</p>
+
+<p>NHTSA does not publish sales figures. So a model year that sold 400,000 cars collects roughly twice the complaints of one that sold 200,000 <em>at identical quality</em>, and nothing in the data corrects for it. Counts also climb with age: a 2014 car has had eleven years in which something could break and get reported, a 2023 car has had two.</p>
+
+<blockquote>A complaint count is not a failure rate. Rank model years by raw count and you are partly ranking them by how many were built and how long they have been on the road.</blockquote>
+
+<h2>What survives: the mix</h2>
+
+<p>Of the complaints a model year <em>did</em> attract, what share name each component?</p>
+
+<p>A year where 40% of complaints name the brakes is telling you something about that year&rsquo;s brakes. The share does not care how many cars were sold, and it is far less sensitive to age than a count, because age inflates the numerator and the denominator together.</p>
+
+<p>So: compare a model year against <strong>its own model&rsquo;s median year</strong>, on component share. Flag a year when one component takes at least 12% of that year&rsquo;s complaints, at least 25 complaints name it, the year has at least 100 complaints in total, and that share is at least 1.8&times; the model&rsquo;s median. Never compare across models &mdash; that reintroduces the volume problem at a larger scale.</p>
+
+<h2>What that turns up</h2>
+
+<p>Five of the 174 year-and-component pairs this flags across fourteen models.</p>
+
+<h3>2018 Nissan Rogue &mdash; braking, 41.5% of the year&rsquo;s complaints</h3>
+<p>253 of 609, against a 3.4% median for this model. A twelvefold concentration, and the largest single share in the whole set.</p>
+<blockquote><em>ODI 11155209</em> &mdash; ON OCT 24TH I WAS ON MY WAY TO DRIVE MY AUTISTIC SON TO HIS DAY PROGRAM WHICH IS LESS THEN A MILE AWAY. AS I WAS DRIVING THE EMERGENCY BRAKE CAME ON AND PULLING ME TO A STOP, THEN I PROCEEDED TO PULL OVER AFTER BEING SHAKEN UP ALONG WITH MY SON.</blockquote>
+
+<h3>2023 Nissan Rogue &mdash; engine and cooling, 53.8&times; the median</h3>
+<p>16.0% of that year&rsquo;s complaints against a 0.3% median: 128 of 799. The sharpest ratio of any year in the set.</p>
+
+<h3>2015 Chevrolet Equinox &mdash; wipers, 36.9%</h3>
+<p>251 of 681, against 3.3%.</p>
+<blockquote><em>ODI 11292378</em> &mdash; WHILE DRIVING ON A 3 LANE HIGHWAY GOING ABOUT 55 MPH DURING A HEAVY RAIN DOWNPOUR, MY WINDSHIELD WIPERS COMPLETELY STOPPED WORKING. THEY SUDDENLY STOPPED MOVING WHILE IN MOTION, ONE EXTENDING OFF THE WINDSHIELD.</blockquote>
+
+<h3>2016 Honda Accord &mdash; exterior lighting, 16.45&times;</h3>
+<p>Across twelve model years exterior lighting is a rounding error for this car: 1.3% of complaints in a typical year. In 2016 it was <strong>20.8%</strong> &mdash; 128 of 616. The owner submissions name the cause within three sentences: the daytime running light LEDs burn out, they are not user-replaceable, and the dealer has to change the whole unit.</p>
+
+<h3>2018&ndash;2019 Honda Civic &mdash; fuel system, about 32&times;</h3>
+<p>15.5% and 14.9% of those years&rsquo; complaints, against a 0.5% median.</p>
+
+<h2>Four things this cannot tell you</h2>
+
+<ol>
+<li><strong>Which car is more reliable.</strong> Cross-model comparison needs the sales volumes this data does not have.</li>
+<li><strong>How likely a failure is for you.</strong> No denominator, no probability. A component taking 36% of complaints does not mean 36% of cars have the fault.</li>
+<li><strong>Whether a problem was fixed.</strong> A recall campaign is in the record; whether a particular car had the work done is a VIN lookup.</li>
+<li><strong>Anything about recent model years.</strong> They are under-represented because the cars are young. A quiet 2024 is not a good 2024.</li>
+</ol>
+
+<h2>Two traps in the data itself</h2>
+
+<p><strong>NHTSA renames cars between years.</strong> A Honda Accord is <code>ACCORD</code> up to 2022 and <code>ACCORD SEDAN</code> plus <code>ACCORD HYBRID</code> from 2023. Ask for the wrong name and the API returns HTTP 400 &mdash; the same answer it gives for a year with no records. Trust that error and you silently lose the most recent model years, which are exactly the ones a buyer is looking at. I lost eleven model years that way before noticing.</p>
+
+<p><strong>And a 400 is sometimes just a 400.</strong> Caching it as &ldquo;nothing on file&rdquo; is worse than failing: it writes zeros into years that certainly have complaints, and nothing in the output says so.</p>
+
+<h2>Do it yourself</h2>
+
+<p>Two endpoints, free, no key:</p>
+<pre><code>api.nhtsa.gov/recalls/recallsByVehicle?make=honda&amp;model=accord&amp;modelYear=2016
+api.nhtsa.gov/complaints/complaintsByVehicle?make=honda&amp;model=accord&amp;modelYear=2016</code></pre>
+<p>Count the complaints per component per year, divide by that year&rsquo;s total, and compare each year against the model&rsquo;s median. That is the whole method, and it is better than ranking by count.</p>
+
+<h2>The full set</h2>
+
+<p>I ran it on fourteen of the most common used cars &mdash; Camry, Corolla, RAV4, Civic, Accord, CR-V, Escape, Altima, Rogue, Outback, Forester, Equinox, Elantra, Sorento &mdash; 164 model years, 84,715 complaints, 729 recall campaigns. One file per model: the year table, the flagged years, and what owners wrote, with the record number for each so you can read the original.</p>
+
+<p><a class="cta" href="https://appenable.gumroad.com/l/kmrriv">What Actually Breaks &mdash; &euro;29</a></p>
+
+<p>Both tools are in it, so you can run the same analysis on any car NHTSA holds. Every number on this page is reproducible from the two endpoints above without buying anything.</p>
+
+<footer>
+<p>Not affiliated with NHTSA or any manufacturer. Nothing here is a safety recommendation: check a specific car&rsquo;s VIN against the manufacturer&rsquo;s recall lookup and have it inspected.</p>
+<p>More measured notes: <a href="https://alexenabled.github.io/">alexenabled.github.io</a></p>
+</footer>
+
+</div>
+</body>
+</html>
